@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arooesh CatchMe</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Arooesh CatchMe</h1>
+        <p id="status">Connecting…</p>
+      </header>
+
+      <section class="panel">
+        <h2>Your position</h2>
+        <dl>
+          <div><dt>Player</dt><dd id="player-name">—</dd></div>
+          <div><dt>Latitude</dt><dd id="lat">—</dd></div>
+          <div><dt>Longitude</dt><dd id="lng">—</dd></div>
+        </dl>
+      </section>
+
+      <section class="panel">
+        <h2>Live players</h2>
+        <ul id="players"></ul>
+      </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

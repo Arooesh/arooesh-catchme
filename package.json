@@ -1,0 +1,25 @@
+{
+  "name": "arooesh-catchme",
+  "version": "0.1.0",
+  "description": "Realtime GPS multiplayer game with live tracking and mobile support",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server/index.js",
+    "start": "node server/index.js",
+    "lint": "node --check server/index.js && node --check public/app.js",
+    "test": "node --test test/smoke.test.js",
+    "hello": "node scripts/hello-world.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.3"
+  }
+}

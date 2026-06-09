@@ -51,3 +51,35 @@ Realtime GPS multiplayer game with live tracking and mobile support.
 # 🌍 Arooesh Systems
 
 Building modern realtime infrastructure.
+
+---
+
+# 💻 Development
+
+## Prerequisites
+
+- Node.js 20+
+
+## Setup
+
+```bash
+npm install
+cp .env.example .env   # optional — defaults work for local dev
+```
+
+## Run
+
+```bash
+npm run dev
+```
+
+Open http://localhost:3000 in a browser. Allow location access to share live GPS updates over Socket.IO.
+
+## Scripts
+
+| Command        | Description                          |
+|----------------|--------------------------------------|
+| `npm run dev`  | Start server with file watch         |
+| `npm start`    | Start server                         |
+| `npm run lint` | Syntax-check server and client JS    |
+| `npm test`     | Run smoke tests                      |
